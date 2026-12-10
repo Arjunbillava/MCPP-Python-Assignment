@@ -15,4 +15,4 @@ Program
 
  Language
 
- Puython
+ Python
