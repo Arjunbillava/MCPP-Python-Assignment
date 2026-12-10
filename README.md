@@ -6,7 +6,7 @@ ISN:MT26RI027
 
 Section:B
 
-Program
+Programs
 
  1. calculator.py - Simple calculator using functions for addition, subtraction, multiplication, and division
  2. patterns.py - Multiplication tables from 1 to 10 using nested loops. 
